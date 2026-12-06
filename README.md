@@ -1,10 +1,15 @@
+<div align="center">
+
 # NETFLY · Suite Ejecutiva V3.1 (Edición Player)
+
 **Herramienta externa de auditoría empresarial, gestión de flota e inventario para Pionero Capital**  
 Desarrollado por RJ Antón / NETFLY Studio (2026–2036)
 
+</div>
+
 ---
 
-## ESPAÑOL
+<h2 align="center">ESPAÑOL</h2>
 
 ### ¿Qué es NETFLY Suite Ejecutiva?
 **NETFLY Suite Ejecutiva V3.1** es una aplicación de escritorio independiente diseñada para analizar tus partidas guardadas de *Pionero Capital* (`savegame.gz`) de forma segura y automática, generando al instante un libro Excel ejecutivo y un informe PDF profesional con el estado real de tu empresa.
@@ -32,7 +37,8 @@ Al tratarse de una herramienta independiente distribuida sin certificado comerci
 
 ---
 
-## ENGLISH
+<h2 align="center">ENGLISH</h2>
+
 
 ### What is NETFLY Executive Suite?
 **NETFLY Executive Suite V3.1** is a standalone desktop companion tool designed to safely and automatically audit your *Pionero Capital* savegames (`savegame.gz`), instantly generating an executive Excel workbook and a professional PDF report with your company's real performance metrics.
@@ -60,7 +66,7 @@ Because this is an independent community tool distributed without an expensive c
 
 ---
 
-## DEUTSCH
+<h2 align="center">DEUTSCH</h2>
 
 ### Was ist die NETFLY Executive Suite?
 Die **NETFLY Executive Suite V3.1** ist eine eigenständige Desktop-Begleitanwendung, die entwickelt wurde, um deine Spielstände von *Pionero Capital* (`savegame.gz`) sicher und automatisch zu analysieren. Sie erstellt im Handumdrehen eine übersichtliche Excel-Arbeitsmappe sowie einen professionellen PDF-Bericht mit den echten Kennzahlen deines Unternehmens.
