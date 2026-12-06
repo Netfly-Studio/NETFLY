@@ -19,7 +19,7 @@ Desarrollado por / Developed by / Entwickelt von **RJ Antón · NETFLY Studio (2
 
 | Descargas / Downloads | Archivo / File |
 | :--- | :--- |
-| **Instalador Windows / Setup (V3.1)** | [Descargar desde Releases / Download](https://github.com) |
+| **Instalador Windows / Setup (V3.1)** | *Próximamente / Coming soon / Demnächst* |
 | **Manual en Español** | [Guia_Usuario_NETFLY_V3_1_SP.pdf](./Guia_Usuario_NETFLY_V3_1_SP.pdf) |
 | **English User Guide** | [NETFLY_User_Guide_V3_1_EN.pdf](./NETFLY_User_Guide_V3_1_EN.pdf) |
 | **Deutsches Benutzerhandbuch** | [NETFLY_Benutzerhandbuch_V3_1_DE.pdf](./NETFLY_Benutzerhandbuch_V3_1_DE.pdf) |
