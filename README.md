@@ -25,6 +25,9 @@ Desarrollado por / Developed by / Entwickelt von **RJ Antón · NETFLY Studio (2
 | **Deutsches Benutzerhandbuch** | [NETFLY_Benutzerhandbuch_V3_1_DE.pdf](./NETFLY_Benutzerhandbuch_V3_1_DE.pdf) |
 
 </div>
+<p align="center">
+  <img width="600" alt="Captura1" src="https://github.com/user-attachments/assets/bc856e79-a864-434c-94a9-38ae9771c8e6" />
+</p>
 
 ---
 
