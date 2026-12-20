@@ -55,7 +55,7 @@ Desarrollado por / Developed by / Entwickelt von **RJ Antón · NETFLY Studio (2
 Al tratarse de una herramienta independiente distribuida sin certificado comercial de firma digital, Windows Defender SmartScreen o algunos antivirus (como Avast) pueden mostrar una advertencia preventiva la primera vez que ejecutes el instalador:
 - En Windows SmartScreen: haz clic en **"Más información"** -> **"Ejecutar de todas formas"**.
 - La aplicación no modifica los archivos de instalación del juego ni requiere conexión a servidores externos.
-- **Verificación de integridad (SHA-256):** `CAAC4A5E36C23451D6918D42C01A789FBDCD067173F2D7EC521DED6DC037F3C7`
+- **Verificación de integridad (SHA-256):** `719E61F1DD95F1BF8243D3442A4F80DB13BB706A985519798183528C97659003`
 
 ---
 
@@ -83,7 +83,7 @@ Al tratarse de una herramienta independiente distribuida sin certificado comerci
 Because this is an independent community tool distributed without an expensive commercial code-signing certificate, Windows Defender SmartScreen or third-party antivirus suites (such as Avast) may display a generic warning when launching the installer for the first time:
 - On Windows SmartScreen: click **"More info"** -> **"Run anyway"**.
 - This software never alters game installation files and runs 100% locally on your PC.
-- **Integrity Check (SHA-256):** `CAAC4A5E36C23451D6918D42C01A789FBDCD067173F2D7EC521DED6DC037F3C7`
+- **Integrity Check (SHA-256):** `719E61F1DD95F1BF8243D3442A4F80DB13BB706A985519798183528C97659003`
 
 ---
 
@@ -111,4 +111,4 @@ Die **NETFLY Executive Suite V3.1** ist eine eigenständige Desktop-Begleitanwen
 Da es sich um ein unabhängiges Community-Tool handelt, das ohne ein kostspieliges kommerzielles Code-Signing-Zertifikat vertrieben wird, können Windows Defender SmartScreen oder Antivirenprogramme (wie z. B. Avast) beim ersten Start des Installers eine allgemeine Warnmeldung anzeigen:
 - Bei Windows SmartScreen: Klicke auf **„Weitere Informationen“** -> **„Trotzdem ausführen“**.
 - Die Anwendung verändert keinerlei Spieldateien und läuft zu 100 % lokal auf deinem PC ohne Verbindung zu externen Servern.
-- **Integritätsprüfung (SHA-256):** `CAAC4A5E36C23451D6918D42C01A789FBDCD067173F2D7EC521DED6DC037F3C7`
+- **Integritätsprüfung (SHA-256):** `719E61F1DD95F1BF8243D3442A4F80DB13BB706A985519798183528C97659003`
